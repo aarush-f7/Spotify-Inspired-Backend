@@ -1,10 +1,12 @@
  const express = require("express");
-const registerUser = require("../controllers/auth.controller");
+const authController = require("../controllers/auth.controller");
 
  const router = express.Router();
 
 
-router.post("/register", registerUser ṇ);
+router.post("/register", authController.registerUser);
+
+router.post("/login", authController.loginUser);
 
 
 
